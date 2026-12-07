@@ -1,0 +1,144 @@
+/* VR ArtSpace — Museum-Inspired Elegant Stylesheet */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-background-color: #F7F3EB;
+    -fx-text-fill: #23201D;
+}
+
+.welcome-root {
+    -fx-background-color: linear-gradient(to bottom right, #23201D, #3A2E25, #1D1A17);
+}
+
+.welcome-card {
+    -fx-background-color: rgba(247, 243, 235, 0.96);
+    -fx-background-radius: 14px;
+    -fx-border-color: #C59B47;
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 14px;
+    -fx-padding: 40px 48px;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 28, 0.2, 0, 10);
+}
+
+.museum-title {
+    -fx-font-family: "Georgia", "Times New Roman", serif;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #23201D;
+}
+
+.museum-subtitle {
+    -fx-font-family: "Georgia", serif;
+    -fx-font-size: 16px;
+    -fx-font-style: italic;
+    -fx-text-fill: #8C6A2B;
+}
+
+.welcome-message {
+    -fx-font-size: 14.5px;
+    -fx-text-fill: #4A423A;
+    -fx-line-spacing: 4px;
+    -fx-text-alignment: center;
+}
+
+.btn-primary {
+    -fx-background-color: #8C6A2B;
+    -fx-text-fill: #FDFBF7;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 11px 26px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.btn-primary:hover {
+    -fx-background-color: #A67E35;
+}
+
+.btn-secondary {
+    -fx-background-color: #EDE6D8;
+    -fx-text-fill: #23201D;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: 600;
+    -fx-padding: 10px 22px;
+    -fx-background-radius: 8px;
+    -fx-border-color: #C5B9A5;
+    -fx-border-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.btn-secondary:hover {
+    -fx-background-color: #E2D8C5;
+}
+
+.btn-danger {
+    -fx-background-color: #8B3A3A;
+    -fx-text-fill: #FDFBF7;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+    -fx-padding: 9px 18px;
+    -fx-background-radius: 8px;
+    -fx-cursor: hand;
+}
+
+.btn-danger:hover {
+    -fx-background-color: #A44646;
+}
+
+.panel-header {
+    -fx-font-family: "Georgia", serif;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #23201D;
+}
+
+.section-label {
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8C6A2B;
+    -fx-text-transform: uppercase;
+}
+
+.stat-card {
+    -fx-background-color: #FDFBF7;
+    -fx-border-color: #DDD3C2;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-padding: 14px 18px;
+}
+
+.stat-value {
+    -fx-font-family: "Georgia", serif;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #8C6A2B;
+}
+
+.stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #5C5349;
+}
+
+.status-badge-ducked {
+    -fx-background-color: #E7F0E9;
+    -fx-text-fill: #2D5A3B;
+    -fx-padding: 5px 12px;
+    -fx-background-radius: 12px;
+    -fx-font-weight: bold;
+    -fx-font-size: 12px;
+}
+
+.status-badge-normal {
+    -fx-background-color: #EDE6D8;
+    -fx-text-fill: #5C4433;
+    -fx-padding: 5px 12px;
+    -fx-background-radius: 12px;
+    -fx-font-size: 12px;
+}
+
+.text-field, .password-field, .text-area, .combo-box {
+    -fx-background-color: #FDFBF7;
+    -fx-border-color: #CFC3AF;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+}
